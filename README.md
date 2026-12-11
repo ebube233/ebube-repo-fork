@@ -1,6 +1,6 @@
 ## 👏 Hi, I'm *Ebube Agbasonu*
 ##  About Me
-Im a freshman at UTSA majoring in Cybersecurity. I used to work as a life guard every summer in highschool but now im focused on getting certifications for my career.
+Im a freshman at UTSA majoring in Cybersecurity. I used to work as a life guard every summer in highschool but now im focused on getting certifications and experience for my career.
 ## ⚒️ Skills
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
